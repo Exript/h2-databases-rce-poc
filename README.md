@@ -1,5 +1,5 @@
 # h2-databases-rce-poc
-Exploit-DB 49384 / H2 Console SQL Alias &amp; JNI Code Execution (No CVE assigned)
+Exploit-DB 49384 / H2 Console SQL Alias &amp; JNI Code Execution 
 
 
 <img width="1341" height="309" alt="resim" src="https://github.com/user-attachments/assets/deb20fae-4754-4b2a-a53a-a18516c2d42f" />
